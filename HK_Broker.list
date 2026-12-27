@@ -1,5 +1,5 @@
 # NAME: HK_Broker
-# DESC: HK/US broker services for Futu, Moomoo, Tiger Brokers, Snowball X, Interactive Brokers, and Schwab
+# DESC: HK/US broker services for Futu, Moomoo, Longbridge, Tiger Brokers, Snowball X, Interactive Brokers, and Schwab
 
 # Futu - core domains
 DOMAIN-SUFFIX,futu.link
@@ -173,3 +173,7 @@ DOMAIN-SUFFIX,schwab.com
 DOMAIN-SUFFIX,schwab.com.cn
 DOMAIN-SUFFIX,schwab.com.hk
 DOMAIN-SUFFIX,schwab.co.uk
+
+# US brokers - thinkorswim
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,tdameritrade.com
